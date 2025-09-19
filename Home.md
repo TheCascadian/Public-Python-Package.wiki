@@ -25,7 +25,7 @@ We welcome contributions to improve this project. Follow these steps to get invo
 1. **Fork the Repository**: Create your own fork of the repository on GitHub.
 2. **Clone the Repository**: Clone your fork to your local machine:
    ```bash
-   git clone https://github.com/your-username/Public-Python-Package.git
+   git clone https://github.com/TheCascadian/Public-Python-Package.git
    ```
 3. **Create a New Branch**: Create a branch for your feature or bug fix:
    ```bash
